@@ -130,3 +130,6 @@ atender aos requisitos funcionais e técnicos estabelecidos para a atividade.
 | Miguel Marques| 01898398  |   testador    |
 | Arthur Felipe | 01886375  |   testador    |
 ```
+## Vídeo de apresentação
+
+[▶ Assistir ao vídeo de apresentação do projeto](docs/video/projeto-educ-financeira.mp4)
